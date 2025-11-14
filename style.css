@@ -1,0 +1,76 @@
+*{
+    margin:0ox;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(237, 255, 248);
+}
+
+.mainBox{
+    border:2px solid rgb(217, 217, 217);
+    width: 28vw;
+    height: 88vh;
+    background-color: white;
+    border-radius: 15px;
+    
+}
+
+.picBox{
+    width: 26vw;
+    height: 40vh;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    margin:auto;
+    margin-top:10px;
+    
+
+}
+
+.mainImg{
+    width: 400px;
+    border-radius: 13px;
+}
+
+.buttons>button{
+    background-color: rgb(242, 255, 251);
+    border-radius: 12px;
+    padding: 2px;
+    border: 1.5px solid rgb(202, 202, 202);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding:2px 8px ;
+    margin: 1px;
+    color:rgb(123, 123, 123);
+}
+
+.buttons{
+    margin: 10px;
+}
+
+.heading > h1{
+color: rgb(35, 35, 35);
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+padding-left: 10px;
+margin: 0px;
+}
+
+.para{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(168, 168, 168);
+    padding: 0px 7px;
+}
+
+.button2 > button{
+    color: rgb(40, 133, 255);
+    background-color: rgb(193, 226, 255);
+    border: 0px;
+    border-radius: 14px;
+    padding: 8px 15px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.button2{
+
+    margin: 0px 120px;
+}
